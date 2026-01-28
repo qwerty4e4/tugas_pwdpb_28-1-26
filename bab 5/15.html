@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contoh CSS Tabel</title>
+  <style>
+    #mahasiswa {
+      font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+      border-collapse: collapse;
+      width: 100%;
+    }
+    
+    #mahasiswa td, #mahasiswa th {
+      border: 1px solid #ddd;
+      padding: 8px;
+    }
+    
+    #mahasiswa tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    
+    #mahasiswa tr:hover {
+      background-color: #ddd;
+    }
+    
+    #mahasiswa th {
+      padding-top: 12px;
+      padding-bottom: 12px;
+      text-align: left;
+      background-color: #0033CC;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <table id="mahasiswa">
+    <tr>
+      <th>NIM</th>
+      <th>Nama</th>
+      <th>Prodi</th>
+    </tr>
+    <tr>
+      <td>18082317</td>
+      <td>Mizard Farid</td>
+      <td>Sistem Informasi</td>
+    </tr>
+    <tr>
+      <td>18082318</td>
+      <td>Dzimar Rauhillah</td>
+      <td>Teknik Komputer</td>
+    </tr>
+  </table>
+</body>
+</html>
